@@ -1,7 +1,5 @@
-
-/*
-  Turns on an Electromagnet on for one second, then off for one second, repeatedly.
-*/
+// minimal Beispiel um einen Elektromagneten zu schalten.
+// für eine Anleitung schaue in die readme.md Datei.
 
 int Electromagnet = 2;
 int LED = 13;
