@@ -1,5 +1,6 @@
 // minimal Beispiel um einen Elektromagneten zu schalten.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Electromagnet
 
 // Pin, an dem der Elektromagnet angeschlossen ist
 const int magnetPin = 2;
