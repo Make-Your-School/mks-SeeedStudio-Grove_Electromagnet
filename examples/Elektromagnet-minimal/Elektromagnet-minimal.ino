@@ -18,7 +18,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_Electromagnet_minimal.ino");
+    Serial.println("Elektromagnet-minimal.ino");
 
     // Magnet und LED sind Ausgänge
     pinMode(magnetPin, OUTPUT);
